@@ -1,5 +1,13 @@
 # From curvature to a 3D centerline
 
+[**Open the 3D lab**](https://richard-2718.github.io/curve-reconstruction-demo/) · [中文演示](https://richard-2718.github.io/curve-reconstruction-demo/?lang=zh)
+
+Drag to rotate the fiber, or use the arrow keys. Select **Part 3** and reduce its torsion to zero to bring the tip back into the plane. Switch to **Frenet frame** and play the reconstruction to follow the tangent, normal and binormal. Drag the position chart to inspect a particular point.
+
+The lab opens with the same three segments as [demo.csv](demo.csv). The two circular arcs each have length $10\pi$ mm. The length slider rounds the displayed value to three decimals. **Export CSV** saves all 121 samples. **Copy link** preserves the segment parameters, camera and tracking point.
+
+Download the repository and open `docs/index.html` to run it offline. The browser implementation has no external dependencies. Run `node test.cjs` with Node.js 18 or later to check the frame, coordinates and straight-segment limit.
+
 Where does a fiber end if it bends through two quarter circles and then twists out of the plane? This Python example reconstructs the curve from the length, curvature and torsion of each segment using the Frenet–Serret equations.
 
 ![Top and side views of two planar arcs followed by a helical arc](projection.png)
